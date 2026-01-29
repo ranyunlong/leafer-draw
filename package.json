@@ -1,6 +1,6 @@
 {
   "name": "leafer-draw",
-  "version": "2.0.0",
+  "version": "2.0.1-beta.3",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
   "type": "module",
@@ -13,7 +13,11 @@
   "types": "types/index.d.ts",
   "unpkg": "dist/web.min.js",
   "jsdelivr": "dist/web.min.js",
-  "files": ["src","types","dist"],
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/leaferjs/leafer-draw.git"
@@ -35,7 +39,7 @@
     "engine"
   ],
   "dependencies": {
-    "@leafer-draw/web": "2.0.0",
-    "@leafer-ui/draw": "2.0.0"
+    "@leafer-draw/web": "workspace:*",
+    "@leafer-ui/draw": "workspace:*"
   }
 }

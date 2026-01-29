@@ -1,6 +1,6 @@
 {
   "name": "@leafer-draw/node",
-  "version": "2.0.0",
+  "version": "2.0.1-beta.3",
   "description": "@leafer-draw/node",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
@@ -14,7 +14,11 @@
   "types": "types/index.d.ts",
   "unpkg": "dist/node.esm.min.js",
   "jsdelivr": "dist/node.esm.min.js",
-  "files": ["src","types","dist"],
+  "files": [
+    "src",
+    "types",
+    "dist"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/leaferjs/leafer-draw.git"
@@ -29,14 +33,14 @@
     "leaferjs"
   ],
   "dependencies": {
-   "@leafer/core": "2.0.0",
-    "@leafer/canvas-node": "2.0.0",
-    "@leafer/image-node": "2.0.0",
-    "@leafer-draw/partner": "2.0.0",
-    "@leafer-ui/draw": "2.0.0",
-    "@leafer-ui/partner": "2.0.0",
-    "@leafer-ui/interface": "2.0.0",
-    "@leafer-in/export": "2.0.0",
-    "@leafer-in/interface": "2.0.0"
+    "@leafer/core": "workspace:*",
+    "@leafer/canvas-node": "workspace:*",
+    "@leafer/image-node": "workspace:*",
+    "@leafer-draw/partner": "workspace:*",
+    "@leafer-ui/draw": "workspace:*",
+    "@leafer-ui/partner": "workspace:*",
+    "@leafer-ui/interface": "workspace:*",
+    "@leafer-in/export": "workspace:*",
+    "@leafer-in/interface": "workspace:*"
   }
 }
